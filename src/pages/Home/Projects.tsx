@@ -86,6 +86,21 @@ const PROJECTS: Project[] = [
     },
   },
   {
+    id: "tria",
+    name: "Tria-AI",
+    tagline: "Do sintoma ao defeito provável",
+    description:
+      "Triagem de ordens de serviço com IA: do sintoma ao defeito provável e às peças, aprendendo com os reparos reais.",
+    tags: ["IA generativa", "Assistência técnica", "React", "FastAPI", "PostgreSQL"],
+    kind: "Triagem com IA",
+    tone: "live",
+    href: "https://triador.dacari.com.br",
+    preview: {
+      url: "https://triador.dacari.com.br/",
+      host: "triador.dacari.com.br",
+    },
+  },
+  {
     id: "smartos",
     name: "SmartOS",
     tagline: "Ordens de serviço, sem papel",

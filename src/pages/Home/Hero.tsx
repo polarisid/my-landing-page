@@ -44,10 +44,10 @@ export default function Hero() {
           </p>
 
           <p className="blurb">
-            Sou o Daniel — desenvolvedor full stack com base em engenharia.
-            Construo sistemas sob medida e implemento IA para a sua empresa
-            automatizar processos, decidir com dados e crescer. Do diagnóstico
-            técnico ao software rodando em produção.
+            A <b className="brand">dacari</b> constrói software sob medida e
+            implementa IA para a sua empresa automatizar processos, decidir com
+            dados e crescer. Do diagnóstico técnico ao sistema rodando em
+            produção — com o rigor de quem vem da engenharia.
           </p>
 
           <div className="actions">
@@ -191,6 +191,12 @@ const Wrap = styled.section`
     font-size: 1.05rem;
     max-width: 52ch;
     margin-top: 22px;
+  }
+  .blurb .brand {
+    color: var(--live);
+    font-weight: 600;
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
   }
 
   .actions {

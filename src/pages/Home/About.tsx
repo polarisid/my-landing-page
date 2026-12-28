@@ -4,10 +4,10 @@ import Reveal from "../../components/Reveal";
 import { Perfil } from "../../img";
 
 const TRAITS = [
-  { k: "Dois mundos", v: "Eletrotécnica de campo e desenvolvimento web, no mesmo profissional." },
-  { k: "Liderança", v: "Supervisor técnico — coordeno equipes e compartilho conhecimento." },
-  { k: "Rigor", v: "A disciplina de quem trabalha com energia, aplicada ao código." },
-  { k: "Curiosidade", v: "Aprendizado constante; sempre atrás do próximo desafio." },
+  { k: "Engenharia aplicada", v: "A disciplina de quem trabalha com energia, levada para cada linha de código." },
+  { k: "Ponta a ponta", v: "Do diagnóstico ao deploy, um único responsável pelo seu sistema." },
+  { k: "Sob medida", v: "Nada de template: cada sistema é desenhado para o seu processo." },
+  { k: "IA de verdade", v: "Automação e IA aplicadas onde geram resultado — não enfeite." },
 ];
 
 export default function About() {
@@ -16,9 +16,9 @@ export default function About() {
       <Container>
         <Grid>
           <Reveal className="lead">
-            <Eyebrow $tone="signal">01 / Sobre mim</Eyebrow>
+            <Eyebrow $tone="signal">01 / A dacari</Eyebrow>
             <SectionTitle>
-              Prazer, eu sou o <em>Daniel</em>.
+              Por trás da <em>dacari</em>.
             </SectionTitle>
 
             <figure className="portrait">
@@ -29,7 +29,7 @@ export default function About() {
               </div>
               <figcaption>
                 <span className="name">Daniel Carvalho</span>
-                <span className="role">Full stack · Engenharia elétrica</span>
+                <span className="role">Fundador · dacari</span>
               </figcaption>
             </figure>
           </Reveal>
@@ -37,19 +37,20 @@ export default function About() {
           <div className="body">
             <Reveal delay={80}>
               <p>
-                Minha história começa no mundo físico: como técnico
-                eletrotécnico, aprendi a lidar com sistemas de energia, medições
-                e a responsabilidade de manter tudo funcionando em campo. Hoje
-                curso Engenharia Elétrica e sigo aprofundando esse lado.
+                A <b>dacari</b> nasceu de uma ideia simples: tratar software com
+                o mesmo rigor de um sistema elétrico, onde nada pode falhar em
+                campo. Por trás dela está o Daniel, que começou como técnico
+                eletrotécnico e hoje cursa Engenharia Elétrica, antes de levar
+                essa disciplina para o código.
               </p>
             </Reveal>
             <Reveal delay={160}>
               <p>
-                A curiosidade me levou ao software. A formação Full Stack na
-                Driven — mais de 1200 horas e 20 projetos — completou a ponte
-                entre os dois mundos. Do TypeScript ao PostgreSQL, construo
-                aplicações web de ponta a ponta, com a mesma exigência que trago
-                do trabalho técnico.
+                Hoje a <b>dacari</b> é onde empresas encontram sistemas sob
+                medida: do TypeScript ao PostgreSQL, da automação à IA aplicada,
+                cada projeto é construído de ponta a ponta — do diagnóstico do
+                problema ao software no ar, com a exigência de quem leva
+                responsabilidade a sério.
               </p>
             </Reveal>
 
@@ -164,6 +165,12 @@ const Grid = styled.div`
     color: var(--muted);
     font-size: clamp(1rem, 2.1vw, 1.1rem);
     margin-bottom: 20px;
+  }
+  .body p b {
+    color: var(--live);
+    font-weight: 600;
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
   }
 
   .traits {
