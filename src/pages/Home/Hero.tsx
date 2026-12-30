@@ -39,15 +39,14 @@ export default function Hero() {
           </h1>
 
           <p className="thesis">
-            Onde a <b className="amp">engenharia</b> encontra o{" "}
-            <b className="sig">código</b>.
+            Onde a <b className="amp">ideia</b> vira <b className="sig">sistema</b>.
           </p>
 
           <p className="blurb">
-            A <b className="brand">dacari</b> constrói software sob medida e
-            implementa IA para a sua empresa automatizar processos, decidir com
-            dados e crescer. Do diagnóstico técnico ao sistema rodando em
-            produção — com o rigor de quem vem da engenharia.
+            A <b className="brand">dacari</b> transforma o problema da sua
+            empresa em software rodando. Sistemas sob medida e IA aplicada para
+            automatizar o que consome tempo, acabar com o retrabalho e colocar
+            os seus dados pra trabalhar — do diagnóstico ao sistema no ar.
           </p>
 
           <div className="actions">
