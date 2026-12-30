@@ -34,9 +34,9 @@ const PROJECTS: Project[] = [
   {
     id: "leadtrack",
     name: "LeadTrack",
-    tagline: "Transforme leads em vendas",
+    tagline: "Nenhum lead esquecido na planilha",
     description:
-      "Plataforma de aceleração de vendas: organiza leads num funil 360°, alerta oportunidades esfriando e dispara WhatsApp com templates — com dashboards e ranking para vendedores e admin. Sem planilha.",
+      "CRM de vendas que organiza cada lead num funil 360°, avisa quando a oportunidade está esfriando e dispara WhatsApp com templates prontos. Dashboards e ranking para o time bater meta — sem planilha, sem lead perdido.",
     tags: ["CRM", "WhatsApp", "Dashboards", "CSV"],
     kind: "SaaS de vendas",
     tone: "signal",
@@ -48,7 +48,7 @@ const PROJECTS: Project[] = [
     name: "StockGo",
     tagline: "Cada posição contada, cada divergência exposta",
     description:
-      "Auditoria de estoque por localização em tempo real: percorra o galpão posição a posição, bipe pela câmera do celular e apure as divergências no fechamento — contagem colaborativa, mapa da rota e exportação com valor por peça.",
+      "Auditoria de estoque posição a posição, em tempo real: a equipe percorre o galpão e bipa pela câmera do celular, com a contagem somando junto. No fechamento, as divergências aparecem na hora — com mapa da rota e exportação do valor por peça.",
     tags: ["Tempo real", "Leitura por câmera", "Colaborativo", "CSV"],
     kind: "Auditoria de estoque",
     tone: "live",
@@ -61,9 +61,9 @@ const PROJECTS: Project[] = [
   {
     id: "fenix",
     name: "Fênix Haus",
-    tagline: "A casa de Aracaju",
+    tagline: "Da contagem regressiva ao camarote reservado",
     description:
-      "Site de lançamento da casa noturna de Aracaju (DJ Dubai): hero temático, contagem regressiva, venda de ingresso e reserva de camarote — cheio de marquees e animações.",
+      "Site de lançamento da casa noturna de Aracaju (DJ Dubai): hero temático, contagem regressiva para a abertura e venda de ingresso e reserva de camarote direto na página — com marquees e animações que entregam a energia da pista.",
     tags: ["Landing", "Evento", "Animações", "Ingressos"],
     kind: "Site de evento",
     tone: "signal",
@@ -75,7 +75,7 @@ const PROJECTS: Project[] = [
     name: "Tracking Online",
     tagline: "A operação sob controle",
     description:
-      "Sistema sob medida para um Smartcenter Samsung: acompanha indicadores em tempo real, gera relatórios e aponta falhas operacionais — integrado ao sistema de rotas e ao sistema interno.",
+      "Sistema sob medida para um Smartcenter Samsung: acompanha os indicadores da operação em tempo real, gera relatórios e aponta as falhas antes que virem problema — integrado ao sistema de rotas e ao sistema interno.",
     tags: ["Tempo real", "Dashboards", "Relatórios", "Integrações"],
     kind: "Painel operacional",
     tone: "live",
@@ -90,7 +90,7 @@ const PROJECTS: Project[] = [
     name: "Tria-AI",
     tagline: "Do sintoma ao defeito provável",
     description:
-      "Triagem de ordens de serviço com IA: do sintoma ao defeito provável e às peças, aprendendo com os reparos reais.",
+      "Triagem de ordens de serviço com IA: a partir do sintoma relatado, aponta o defeito provável e as peças necessárias — e fica mais preciso aprendendo com os reparos reais da assistência.",
     tags: ["IA generativa", "Assistência técnica", "React", "FastAPI", "PostgreSQL"],
     kind: "Triagem com IA",
     tone: "live",
@@ -105,7 +105,7 @@ const PROJECTS: Project[] = [
     name: "SmartOS",
     tagline: "Ordens de serviço, sem papel",
     description:
-      "Gestão de ordens de serviço para equipes técnicas: abertura de chamados, acompanhamento de status e histórico de atendimentos centralizados — do pedido à conclusão.",
+      "Gestão de ordens de serviço para equipes técnicas: abertura de chamado, acompanhamento de status e histórico de atendimentos num só lugar — do pedido à conclusão, sem papel e sem retrabalho.",
     tags: ["React", "Node.js", "PostgreSQL"],
     kind: "Sistema de gestão",
     tone: "signal",
@@ -119,11 +119,12 @@ export default function Projects() {
         <Reveal>
           <Eyebrow $tone="signal">Projetos</Eyebrow>
           <SectionTitle>
-            Coisas que eu já <em>coloquei no ar</em>.
+            O que eu já <em>coloquei no ar</em>.
           </SectionTitle>
           <Lead>
-            De sistemas de gestão a sites de alta produção — soluções
-            construídas de ponta a ponta e no ar de verdade.
+            De sistemas de gestão a sites de lançamento — cada projeto
+            construído de ponta a ponta e entregue rodando em produção, não em
+            protótipo. Pode clicar: está tudo no ar.
           </Lead>
         </Reveal>
 
